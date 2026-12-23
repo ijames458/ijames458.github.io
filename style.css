@@ -487,23 +487,35 @@ body {
 }
 
 #p1button {
-    background-image: url(images/p1logo.webp);
+    background-image: url(images/SiteNav/p1logo.webp);
+}
+
+#fchbutton {
+    background-image: url(images/SiteNav/fetchThumbnail.webp);
+}
+
+#ttrbutton {
+    background-image: url(images/Projects/Main/PLN/ttrtitle.webp);
 }
 
 #bscbutton {
-    background-image: url(images/bsc.webp);
+    background-image: url(images/SiteNav/bsc.webp);
+}
+
+#awsbutton {
+    background-image: url(images/SiteNav/aws.webp);
 }
 
 #antbutton {
-    background-image: url(images/antgame.webp);
+    background-image: url(images/SiteNav/antgame.webp);
 }
 
 #bsebutton {
-    background-image: url(images/basementgame.webp);
+    background-image: url(images/SiteNav/basementgame.webp);
 }
 
 #spcbutton {
-    background-image: url(images/personal\ space.webp);
+    background-image: url(images/SiteNav/personal\ space.webp);
 }
 
 #projectdescription {
@@ -513,6 +525,7 @@ body {
 
 #pdcontainer {
     display: flex;
+    flex-direction: column;
     justify-content: space-evenly;
     flex-wrap: wrap;
 }
@@ -531,10 +544,8 @@ body {
 .studiotag {
     border: solid 3px;
     height: 7.5rem;
-    margin-top: 30px;
-    left: 0;
+    margin-top: 5em;
     width: 300px;
-    position: absolute;
     display: flex;
     justify-content: flex-end;
     align-items: center;
@@ -558,6 +569,10 @@ body {
     background-color: white;
 }
 
+#psttag {
+    background-color: #d7d7d7;
+}
+
 #bsclogo {
     background-color: white;
 }
@@ -568,7 +583,6 @@ body {
 
 #projectdetails {
     text-align: center;
-    margin-top: 3rem;
 }
 
 #projectdetails a {
@@ -589,6 +603,7 @@ body {
 
 #projectdetails h2 {
     font-size: var(--fs-pdethead);
+    margin-top: 0;
     margin-bottom: 2rem;
 }
 
@@ -694,13 +709,18 @@ body {
     padding-top: 30px;
     flex-direction: column;
     align-items: center;
-    overflow-y: auto;
+    overflow-y: scroll;
     -moz-box-sizing: border-box;
     -webkit-box-sizing: border-box;
     box-sizing: border-box;
 }
 
 .cmedia {
+    width: 685px;
+    border: solid 1px;
+}
+
+.cImage {
     width: 685px;
     border: solid 1px;
 }
@@ -731,6 +751,9 @@ body {
 }
 
 #oslist {
+    display: flex;
+    flex-direction: column;
+
     list-style: none;
     margin: 0;
     padding: 0;
@@ -745,9 +768,13 @@ body {
     font-size: var(--fs-ostitle);
 }
 
+#oslistitem {}
+
 #oscontent {
     display: flex;
+    flex-direction: row;
     flex-wrap: wrap;
+
     gap: 5em;
     padding-left: 2rem;
     padding-bottom: 2rem;
@@ -765,37 +792,42 @@ body {
 }
 
 #li1 {
-    background-image: url(images/mountains.webp);
+    background-image: url(images/SiteNav/aim.webp);
     animation: fadeIn 0.5s ease-in;
 }
 
 #li2 {
-    background-image: url(images/vaporwave.webp);
+    background-image: url(images/SiteNav/carthumb.webp);
     animation: fadeIn 1.0s ease-in;
 }
 
 #li3 {
-    background-image: url(images/wiiu.webp);
+    background-image: url(/images/Projects/Small/Mountain/mountains.webp);
     animation: fadeIn 1.5s ease-in;
 }
 
 #li4 {
-    background-image: url(images/trainstation.webp);
+    background-image: url(images/Projects/Small/Vapor/vaporwave.webp);
     animation: fadeIn 2.0s ease-in;
 }
 
 #li5 {
-    background-image: url(images/cubethumbnail.webp);
+    background-image: url(images/Projects/Small/WiiU/wiiu.webp);
     animation: fadeIn 0.5s ease-in;
 }
 
 #li6 {
-    background-image: url(images/boardthumbnail.webp);
+    background-image: url(images/Projects/Small/Train/trainstation.webp);
     animation: fadeIn 0.5s ease-in;
 }
 
 #li7 {
-    background-image: url(images/ttrtitle.webp);
+    background-image: url(images/SiteNav/cubethumbnail.webp);
+    animation: fadeIn 0.5s ease-in;
+}
+
+#li8 {
+    background-image: url(images/SiteNav/boardthumbnail.webp);
     animation: fadeIn 0.5s ease-in;
 }
 

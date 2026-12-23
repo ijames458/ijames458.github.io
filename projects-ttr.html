@@ -1,0 +1,228 @@
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.dropdown-content').hide();
+            $('#link2').on('click', function () {
+                if ($('#link2').hasClass('pressed')) {
+                    $('.dropdown-content').hide();
+                    $('#link2').removeClass('pressed');
+                } else {
+                    $('.dropdown-content').show();
+                    $('#link2').addClass('pressed');
+                }
+            });
+
+            $('#topnavigation').on('mouseleave', function () {
+                $('.dropdown-content').hide();
+                $('#link2').removeClass('pressed');
+            });
+            $('.dropdown-content').on('mouseleave', function () {
+                $('.dropdown-content').hide();
+                $('#link2').removeClass('pressed');
+            });
+
+            $("#p1img").click(function () {
+                window.location = "projects-p1.html";
+            })
+            $("#fchimg").click(function () {
+                window.location = "projects-fch.html";
+            })
+            $("#ttrimg").click(function () {
+                window.location = "projects-ttr.html";
+            })
+            $("#bscimg").click(function () {
+                window.location = "projects-bsc.html";
+            })
+            $("#awsimg").click(function () {
+                window.location = "projects-aws.html";
+            })
+            $("#antimg").click(function () {
+                window.location = "projects-ant.html";
+            })
+            $("#bseimg").click(function () {
+                window.location = "projects-bse.html";
+            })
+            $("#spcimg").click(function () {
+                window.location = "projects-spc.html";
+            })
+
+            $(".studiotag").click(function () {
+                window.open("https://www.youtube.com/@PastaBlasterStudios", '_blank');
+            });
+        })
+    </script>
+</head>
+
+<body class="overflow">
+    <div id="navcontainer">
+        <nav>
+            <ul id="topnavigation">
+                <li class="navitem"><a id="link" href="index.html">Home</a></li>
+                <li class="navitem"><a id="link" href="projects.html">Projects</a></li>
+                <li class="navitem"><a id="link" href="other-stuff.html">Other Stuff</a></li>
+                <li class="navitem" id="dropdown"><a id="link2">Contact</a>
+                    <div class="dropdown-content">
+                        <a class="dropdown-links" href="https://www.linkedin.com/in/isaac-james-932553297/"
+                            target="_blank">LinkedIn</a>
+                        <a class="dropdown-links" href="https://github.com/ijames458" target="_blank">GitHub</a>
+                        <a class="dropdown-links" href="https://bsky.app/profile/squidcicle12.bsky.social"
+                            target="_blank">Bluesky</a>
+                        <a class="dropdown-links" href="mailto:isaacjames4580@gmail.com?Subject=Hello%20Isaac">Email</a>
+                    </div>
+                </li>
+        </nav>
+    </div>
+
+    <main class="wrapper" id="projectsmain">
+        <section class="container" id="projectscontainer">
+            <div id="projecttititlebox">
+                <div>
+                    <h1>Projects</h1>
+                </div>
+                <div>
+                    <p>Check out all the things I've been a part of developing!</p>
+                </div>
+            </div>
+            <div id="pbuttonlist">
+                <div class="button" id="p1img" title="Phoenix One">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="p1button"></div>
+                    </div>
+                    <p>Phoenix One</p>
+                </div>
+                <div class="button" id="fchimg" title="Fetch!">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="fchbutton"></div>
+                    </div>
+                    <p>Fetch!</p>
+                </div>
+                <div class="button active" id="ttrimg" title="Thread The Ring">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="ttrbutton"></div>
+                    </div>
+                    <p>Thread the Ring</p>
+                </div>
+                <div class="button" id="bscimg" title="Beachside Campfire">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="bscbutton"></div>
+                    </div>
+                    <p>Beachside Campfire</p>
+                </div>
+                <div class="button" id="awsimg" title="Anti-Wraith-Stroopwafeller">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="awsbutton"></div>
+                    </div>
+                    <p>Anti-Wraith-Stroopwafeller</p>
+                </div>
+                <div class="button" id="antimg" title="The Very Hungry Anterpillar">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="antbutton"></div>
+                    </div>
+                    <p>The Very Hungry Anterpillar</p>
+                </div>
+                <div class="button" id="spcimg" title="Personal Space">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="spcbutton"></div>
+                    </div>
+                    <p>Personal Space</p>
+                </div>
+                <div class="button" id="bseimg" title="Basement Game">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="bsebutton"></div>
+                    </div>
+                    <p>Basement Game</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projectdescription">
+            <ul id="pdlist">
+                <li id="projectheader" class="plistitem">
+                    <div id="pdcontainer">
+                        <div class="studiotag">
+                            <div class="studioimg" id="psttag" title="Pastablaster Studios Youtube Channel"><img
+                                    id="lswlogo" src="images/SiteNav/pastablaster_logo.png"
+                                    alt="Pastablaster Studios' Logo">
+                            </div>
+                        </div>
+                        <div id="projectdetails">
+                            <h2>Thread the Ring</h2>
+                            <h3>Developed by Myself!</h3>
+                            <h3>Finished: 2020</h3>
+                            <h3>Made as my Major Work for the HSC Industrial Technology: Multimedia unit for Year 12
+                            </h3>
+                            <!-- <div class="txtimg">
+                                    <img id="lswlogo" src="images/LSW-Logo.png">
+                                </div>
+                                <h3> L Stands for Winner</h3> -->
+                            <!-- <h3><a href="" target="_blank"
+                                    title="Play the game here!">Play it
+                                    here!</a></h3> -->
+                        </div>
+                        <!-- <div id="gamelogo">
+                                <img src="images/basementgame.webp">
+                            </div> -->
+                        <div id="projectoutline">
+                            <p class="regtext">A 3D Game putting your flight skills to the test!</p>
+                            <p class="regtext">Twist, Turn and soar your way around around the stage, flying through
+                                all of the rings in order to make it to the finish line!</p>
+                            <p class="regtext">This project acheived a mark of 100/100 for the Major-Work section of the
+                                HSC Industrial Technology: Multimedia unit.</p>
+                        </div>
+                    </div>
+                </li>
+                <li id="projectroles" class="plistitem">
+                    <h2>My Responsibilities</h2>
+                    <div id="prcontainer">
+                        <div id="r1" class="roles">
+                            <h3 id="roletitle">Designer/Developer</h3>
+                            <div id="rolestext" class="regtext">
+                                <p>This was my first solo project which I made for my final assignment for my industrial
+                                    tech class in Year 12, and I was responsible for its entire development process!</p>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <li id="projectcontributions" class="plistitem">
+                    <h2>My Contributions</h2>
+                    <div id="pccontainer">
+                        <div id="contribution-text">
+                            <h3>Flying high, in the sky</h3>
+                            <p class="regtext">This project included the production of custom flight physics, a
+                                collision system
+                                for the plane and obstacles, a raycast-based scoring system for the rings, high-score
+                                systems, level progression functionality, custom UI and more. In terms of 3D
+                                Development, it included the production of the plane, islands, rings, obstacles, etc.
+                            </p>
+                            <p class="regtext">Developing it solo was a huge learning curve, given that I was
+                                responsible for almost everything that went into it, and especially as I had never
+                                programmed anything before at the time, but I was more than up for the challenge. I
+                                tried to keep the flying mechanics to a more arcade-y level, as my inspiration was
+                                Pilotwings on the NES. The project was kept to a low-poly style, both in terms of
+                                personal preference and the limit of what my laptop could handle at the time.</p>
+                            <hr>
+                        </div>
+                        <div id="contribution-media">
+                            <img class="cImage" src="images/Projects/Main/PLN/ttrgame.webp">
+                            </img>
+                            <img class="cImage" src="images/Projects/Main/PLN/plane.webp">
+                            </img>
+                            <img class="cImage" src="images/Projects/Main/PLN/fl5.webp">
+                            </img>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </section>
+        </section>
+    </main>
+    <div id="footbar"></div>
+</body>
+
+</html>

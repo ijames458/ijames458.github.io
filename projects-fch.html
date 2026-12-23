@@ -1,0 +1,225 @@
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.dropdown-content').hide();
+            $('#link2').on('click', function () {
+                if ($('#link2').hasClass('pressed')) {
+                    $('.dropdown-content').hide();
+                    $('#link2').removeClass('pressed');
+                } else {
+                    $('.dropdown-content').show();
+                    $('#link2').addClass('pressed');
+                }
+            });
+
+            $('#topnavigation').on('mouseleave', function () {
+                $('.dropdown-content').hide();
+                $('#link2').removeClass('pressed');
+            });
+            $('.dropdown-content').on('mouseleave', function () {
+                $('.dropdown-content').hide();
+                $('#link2').removeClass('pressed');
+            });
+
+            $("#p1img").click(function () {
+                window.location = "projects-p1.html";
+            })
+            $("#fchimg").click(function () {
+                window.location = "projects-fch.html";
+            })
+            $("#ttrimg").click(function () {
+                window.location = "projects-ttr.html";
+            })
+            $("#bscimg").click(function () {
+                window.location = "projects-bsc.html";
+            })
+            $("#awsimg").click(function () {
+                window.location = "projects-aws.html";
+            })
+            $("#antimg").click(function () {
+                window.location = "projects-ant.html";
+            })
+            $("#bseimg").click(function () {
+                window.location = "projects-bse.html";
+            })
+            $("#spcimg").click(function () {
+                window.location = "projects-spc.html";
+            })
+
+            $(".studiotag").click(function () {
+                window.open("https://www.youtube.com/@PastaBlasterStudios", '_blank');
+            });
+        })
+    </script>
+</head>
+
+<body class="overflow">
+    <div id="navcontainer">
+        <nav>
+            <ul id="topnavigation">
+                <li class="navitem"><a id="link" href="index.html">Home</a></li>
+                <li class="navitem"><a id="link" href="projects.html">Projects</a></li>
+                <li class="navitem"><a id="link" href="other-stuff.html">Other Stuff</a></li>
+                <li class="navitem" id="dropdown"><a id="link2">Contact</a>
+                    <div class="dropdown-content">
+                        <a class="dropdown-links" href="https://www.linkedin.com/in/isaac-james-932553297/"
+                            target="_blank">LinkedIn</a>
+                        <a class="dropdown-links" href="https://github.com/ijames458" target="_blank">GitHub</a>
+                        <a class="dropdown-links" href="https://bsky.app/profile/squidcicle12.bsky.social"
+                            target="_blank">Bluesky</a>
+                        <a class="dropdown-links" href="mailto:isaacjames4580@gmail.com?Subject=Hello%20Isaac">Email</a>
+                    </div>
+                </li>
+        </nav>
+    </div>
+
+    <main class="wrapper" id="projectsmain">
+        <section class="container" id="projectscontainer">
+            <div id="projecttititlebox">
+                <div>
+                    <h1>Projects</h1>
+                </div>
+                <div>
+                    <p>Check out all the things I've been a part of developing!</p>
+                </div>
+            </div>
+            <div id="pbuttonlist">
+                <div class="button" id="p1img" title="Phoenix One">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="p1button"></div>
+                    </div>
+                    <p>Phoenix One</p>
+                </div>
+                <div class="button active" id="fchimg" title="Fetch!">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="fchbutton"></div>
+                    </div>
+                    <p>Fetch!</p>
+                </div>
+                <div class="button" id="ttrimg" title="Thread The Ring">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="ttrbutton"></div>
+                    </div>
+                    <p>Thread the Ring</p>
+                </div>
+                <div class="button" id="bscimg" title="Beachside Campfire">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="bscbutton"></div>
+                    </div>
+                    <p>Beachside Campfire</p>
+                </div>
+                <div class="button" id="awsimg" title="Anti-Wraith-Stroopwafeller">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="awsbutton"></div>
+                    </div>
+                    <p>Anti-Wraith-Stroopwafeller</p>
+                </div>
+                <div class="button" id="antimg" title="The Very Hungry Anterpillar">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="antbutton"></div>
+                    </div>
+                    <p>The Very Hungry Anterpillar</p>
+                </div>
+                <div class="button" id="spcimg" title="Personal Space">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="spcbutton"></div>
+                    </div>
+                    <p>Personal Space</p>
+                </div>
+                <div class="button" id="bseimg" title="Basement Game">
+                    <div class="imgcontainer">
+                        <div class="buttonimg" id="bsebutton"></div>
+                    </div>
+                    <p>Basement Game</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projectdescription">
+            <ul id="pdlist">
+                <li id="projectheader" class="plistitem">
+                    <div id="pdcontainer">
+                        <div class="studiotag">
+                            <div class="studioimg" id="psttag" title="Pastablaster Studios Youtube Channel"><img
+                                    id="lswlogo" src="images/SiteNav/pastablaster_logo.png"
+                                    alt="Pastablaster Studios' Logo">
+                            </div>
+                        </div>
+                        <div id="projectdetails">
+                            <h2>Fetch!</h2>
+                            <h3>Developed by Myself!</h3>
+                            <!-- <h3>Made for the Pirate Software Game Jam 15</h3> -->
+                            <h3>Released: 2026</h3>
+                            <h3><a href="https://ijames-458.itch.io/fetch" target="_blank"
+                                    title="Play the game here!">Play it
+                                    here!</a></h3>
+                        </div>
+
+                        <div id="projectoutline">
+                            <p class="regtext">A 2D Platformer game about catching a ball.</p>
+                            <p class="regtext">Navigate the terrain and keep bouncing the ball up in the air until you
+                                can catch it at the end!</p>
+                        </div>
+                    </div>
+                </li>
+                <li id="projectroles" class="plistitem">
+                    <h2>My Responsibilities</h2>
+                    <div id="prcontainer">
+                        <div id="r1" class="roles">
+                            <h3 id="roletitle">Designer/Developer</h3>
+                            <div id="rolestext" class="regtext">
+                                <p>After I made a decision to improve my working habits and self-discipline, I decided
+                                    to get to work on what is now my second solo game project! The aim of this project
+                                    was to get something finished and published, rather than something complex and
+                                    technically impressive, which is why this project is rather simple in terms of
+                                    mechanics and design.</p>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <li id="projectcontributions" class="plistitem">
+                    <h2>My Contributions</h2>
+                    <div id="pccontainer">
+                        <div id="contribution-text">
+                            <h3>Go Long!</h3>
+                            <p class="regtext">Despite its size, this project still contains plenty of features,
+                                including
+                                character movement, adjustable difficulty, multiple levels, and perhaps most
+                                importantly of all, a published, playable version! I also learnt a lot of new things
+                                with this project, perhaps most notably pixel art and animations, which ended up
+                                taking the most of project development time, but ended up looking very good for a
+                                first attempt, at least in my opinion. Despite its intended simplicity, there were
+                                still plenty of challenges that I managed to overcome, such as code architecture and
+                                save/loading systems.</p>
+                            <p class="regtext">I also learnt a lot of new things
+                                with this project, perhaps most notably pixel art and animations, which ended up
+                                taking the most of project development time, but ended up looking very good for a
+                                first attempt, at least in my opinion. Despite its intended simplicity, there were
+                                still plenty of challenges that I managed to overcome, such as code architecture and
+                                save/loading systems.</p>
+                            <hr>
+                        </div>
+                        <div id="contribution-media">
+                            <img class="cImage" src="images/Projects/Main/FCH/fch-2.JPG">
+                            </img>
+                            <img class="cImage" src="images/Projects/Main/FCH/fch-3.JPG">
+                            </img>
+                            <img class="cImage" src="images/Projects/Main/FCH/fch-5.JPG">
+                            </img>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </section>
+        </section>
+    </main>
+    <div id="footbar"></div>
+</body>
+
+</html>
